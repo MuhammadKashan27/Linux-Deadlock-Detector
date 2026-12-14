@@ -156,8 +156,8 @@ This project demonstrates practical understanding of:
 
 ## Author
 
--Muhammad Kashan
--Shaheer Ahmed Khan
--Muhammad Musab Anjum
--Atta Ur Rehman
--Zubair Ahmed
+**Muhammad Kashan (Group Leader)**
+**Shaheer Ahmed Khan**
+**Muhammad Musab Anjum**
+**Atta Ur Rehman**
+**Zubair Ahmed**
